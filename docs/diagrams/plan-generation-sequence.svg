@@ -1,0 +1,13 @@
+﻿<svg viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#004b8d"/></marker></defs>
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#004b8d">Plan Generation Sequence</text>
+  <text x="110" y="70" text-anchor="middle" font-family="Arial" font-weight="700">User</text><text x="310" y="70" text-anchor="middle" font-family="Arial" font-weight="700">React Onboarding</text><text x="535" y="70" text-anchor="middle" font-family="Arial" font-weight="700">Express API</text><text x="760" y="70" text-anchor="middle" font-family="Arial" font-weight="700">MongoDB</text>
+  <line x1="110" y1="85" x2="110" y2="385" stroke="#ccd6e2"/><line x1="310" y1="85" x2="310" y2="385" stroke="#ccd6e2"/><line x1="535" y1="85" x2="535" y2="385" stroke="#ccd6e2"/><line x1="760" y1="85" x2="760" y2="385" stroke="#ccd6e2"/>
+  <line x1="110" y1="125" x2="310" y2="125" stroke="#004b8d" stroke-width="2" marker-end="url(#arrow4)"/><text x="210" y="115" text-anchor="middle" font-family="Arial" font-size="12">enters profile + goal</text>
+  <line x1="310" y1="180" x2="535" y2="180" stroke="#004b8d" stroke-width="2" marker-end="url(#arrow4)"/><text x="422" y="170" text-anchor="middle" font-family="Arial" font-size="12">PUT /users/profile</text>
+  <line x1="535" y1="225" x2="760" y2="225" stroke="#004b8d" stroke-width="2" marker-end="url(#arrow4)"/><text x="648" y="215" text-anchor="middle" font-family="Arial" font-size="12">save settings</text>
+  <line x1="310" y1="280" x2="535" y2="280" stroke="#004b8d" stroke-width="2" marker-end="url(#arrow4)"/><text x="422" y="270" text-anchor="middle" font-family="Arial" font-size="12">POST /plan/generate</text>
+  <line x1="535" y1="325" x2="760" y2="325" stroke="#004b8d" stroke-width="2" marker-end="url(#arrow4)"/><text x="648" y="315" text-anchor="middle" font-family="Arial" font-size="12">store 4-week plan</text>
+  <line x1="535" y1="370" x2="310" y2="370" stroke="#e5a823" stroke-width="2" marker-end="url(#arrow4)"/><text x="422" y="360" text-anchor="middle" font-family="Arial" font-size="12">return dashboard data</text>
+</svg>

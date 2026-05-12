@@ -1,0 +1,14 @@
+﻿<svg viewBox="0 0 960 300" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#e5a823"/></marker></defs>
+  <rect width="960" height="300" fill="#ffffff"/>
+  <text x="480" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#004b8d">Main User Flow</text>
+  <rect x="30" y="110" width="150" height="82" rx="40" fill="#004b8d"/><text x="105" y="145" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">Register</text><text x="105" y="168" text-anchor="middle" font-family="Arial" font-size="12" fill="white">or Login</text>
+  <rect x="220" y="110" width="150" height="82" rx="16" fill="#eaf3ff" stroke="#004b8d"/><text x="295" y="141" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Onboarding</text><text x="295" y="165" text-anchor="middle" font-family="Arial" font-size="12">height, weight, goal</text>
+  <rect x="410" y="110" width="150" height="82" rx="16" fill="#fff8e7" stroke="#e5a823"/><text x="485" y="141" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Generate Plan</text><text x="485" y="165" text-anchor="middle" font-family="Arial" font-size="12">4 weeks + calories</text>
+  <rect x="600" y="110" width="150" height="82" rx="16" fill="#eaf3ff" stroke="#004b8d"/><text x="675" y="141" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Dashboard</text><text x="675" y="165" text-anchor="middle" font-family="Arial" font-size="12">workouts + logs</text>
+  <rect x="790" y="110" width="140" height="82" rx="16" fill="#eefcf2" stroke="#2d8f4e"/><text x="860" y="141" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Stats</text><text x="860" y="165" text-anchor="middle" font-family="Arial" font-size="12">charts + progress</text>
+  <line x1="180" y1="151" x2="220" y2="151" stroke="#e5a823" stroke-width="3" marker-end="url(#arrow2)"/>
+  <line x1="370" y1="151" x2="410" y2="151" stroke="#e5a823" stroke-width="3" marker-end="url(#arrow2)"/>
+  <line x1="560" y1="151" x2="600" y2="151" stroke="#e5a823" stroke-width="3" marker-end="url(#arrow2)"/>
+  <line x1="750" y1="151" x2="790" y2="151" stroke="#e5a823" stroke-width="3" marker-end="url(#arrow2)"/>
+</svg>

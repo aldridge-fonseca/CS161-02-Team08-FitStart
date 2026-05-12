@@ -1,0 +1,24 @@
+﻿<svg viewBox="0 0 960 350" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arrow5" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#004b8d"/></marker></defs>
+  <rect width="960" height="350" fill="#ffffff"/>
+  <text x="480" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#004b8d">Accountability Partner Flow</text>
+  <rect x="55" y="95" width="170" height="85" rx="14" fill="#eaf3ff" stroke="#004b8d"/>
+  <text x="140" y="130" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">New User</text>
+  <text x="140" y="155" text-anchor="middle" font-family="Arial" font-size="12">clicks Find Partner</text>
+  <rect x="290" y="95" width="180" height="85" rx="14" fill="#fff8e7" stroke="#e5a823"/>
+  <text x="380" y="130" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Partner API</text>
+  <text x="380" y="155" text-anchor="middle" font-family="Arial" font-size="12">checks waiting queue</text>
+  <rect x="535" y="95" width="180" height="85" rx="14" fill="#eefcf2" stroke="#2d8f4e"/>
+  <text x="625" y="130" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Pending User</text>
+  <text x="625" y="155" text-anchor="middle" font-family="Arial" font-size="12">Demo User 3</text>
+  <rect x="780" y="95" width="140" height="85" rx="14" fill="#f6f8fb" stroke="#8796aa"/>
+  <text x="850" y="130" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Active Pair</text>
+  <text x="850" y="155" text-anchor="middle" font-family="Arial" font-size="12">both users linked</text>
+  <line x1="225" y1="138" x2="290" y2="138" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow5)"/>
+  <line x1="470" y1="138" x2="535" y2="138" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow5)"/>
+  <line x1="715" y1="138" x2="780" y2="138" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow5)"/>
+  <rect x="295" y="245" width="370" height="70" rx="14" fill="#004b8d"/>
+  <text x="480" y="274" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="white">Send Nudge</text>
+  <text x="480" y="298" text-anchor="middle" font-family="Arial" font-size="12" fill="white">reaction + optional message saved for partner</text>
+  <line x1="850" y1="180" x2="665" y2="260" stroke="#e5a823" stroke-width="2.5" marker-end="url(#arrow5)"/>
+</svg>

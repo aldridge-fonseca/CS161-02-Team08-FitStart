@@ -1,0 +1,52 @@
+version: "3.8"
+
+services:
+  mongo:
+    image: mongo:7
+    container_name: fitstart-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - fitstart-net
+
+  server:
+    build: ./server
+    container_name: fitstart-server
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - MONGO_URI=mongodb://mongo:27017/fitstart
+      - JWT_SECRET=fitstart-dev-secret-change-in-prod
+      - PORT=3000
+    depends_on:
+      - mongo
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+    networks:
+      - fitstart-net
+
+  client:
+    build: ./client
+    container_name: fitstart-client
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:3000
+    depends_on:
+      - server
+    volumes:
+      - ./client:/app
+      - /app/node_modules
+    networks:
+      - fitstart-net
+
+volumes:
+  mongo-data:
+
+networks:
+  fitstart-net:
+    driver: bridge

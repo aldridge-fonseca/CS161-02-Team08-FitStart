@@ -1,0 +1,34 @@
+﻿<svg viewBox="0 0 960 430" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#004b8d"/></marker></defs>
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#004b8d">System Architecture</text>
+  <rect x="35" y="70" width="230" height="130" rx="14" fill="#eaf3ff" stroke="#004b8d" stroke-width="2"/>
+  <text x="150" y="107" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#004b8d">React Frontend</text>
+  <text x="150" y="137" text-anchor="middle" font-family="Arial" font-size="13">Vite + TailwindCSS</text>
+  <text x="150" y="161" text-anchor="middle" font-family="Arial" font-size="13">Recharts + 3D UI</text>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial" font-size="13">JWT on client</text>
+  <rect x="365" y="70" width="250" height="130" rx="14" fill="#fff8e7" stroke="#e5a823" stroke-width="2"/>
+  <text x="490" y="107" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#8a6200">Express API</text>
+  <text x="490" y="137" text-anchor="middle" font-family="Arial" font-size="13">Auth, Plans, Logs</text>
+  <text x="490" y="161" text-anchor="middle" font-family="Arial" font-size="13">Stats, Partners, Nudges</text>
+  <text x="490" y="185" text-anchor="middle" font-family="Arial" font-size="13">JWT middleware</text>
+  <rect x="705" y="70" width="210" height="130" rx="14" fill="#eefcf2" stroke="#2d8f4e" stroke-width="2"/>
+  <text x="810" y="107" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#1c6b36">MongoDB</text>
+  <text x="810" y="137" text-anchor="middle" font-family="Arial" font-size="13">Users, Plans</text>
+  <text x="810" y="161" text-anchor="middle" font-family="Arial" font-size="13">Daily Logs</text>
+  <text x="810" y="185" text-anchor="middle" font-family="Arial" font-size="13">Partners, Nudges</text>
+  <rect x="112" y="285" width="180" height="95" rx="12" fill="#f6f8fb" stroke="#8796aa"/>
+  <text x="202" y="319" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">Docker Compose</text>
+  <text x="202" y="344" text-anchor="middle" font-family="Arial" font-size="12">client :5173</text>
+  <text x="202" y="364" text-anchor="middle" font-family="Arial" font-size="12">server :3000</text>
+  <rect x="390" y="275" width="210" height="115" rx="12" fill="#f6f8fb" stroke="#8796aa"/>
+  <text x="495" y="309" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700">App Services</text>
+  <text x="495" y="335" text-anchor="middle" font-family="Arial" font-size="12">Plan Generator</text>
+  <text x="495" y="355" text-anchor="middle" font-family="Arial" font-size="12">Notification Generator</text>
+  <text x="495" y="375" text-anchor="middle" font-family="Arial" font-size="12">Stats Aggregation</text>
+  <line x1="265" y1="135" x2="365" y2="135" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="315" y="123" text-anchor="middle" font-family="Arial" font-size="12">REST API</text>
+  <line x1="615" y1="135" x2="705" y2="135" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="660" y="123" text-anchor="middle" font-family="Arial" font-size="12">Mongoose</text>
+  <line x1="490" y1="200" x2="495" y2="275" stroke="#004b8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>
